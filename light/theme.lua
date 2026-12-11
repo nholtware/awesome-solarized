@@ -4,11 +4,12 @@
 -------------------------------
 
 local themes_path = require("gears.filesystem").get_configuration_dir() .. "/themes/awesome-solarized/"
+local default_theme_path = require("gears.filesystem").get_themes_dir() .. "default/"
 local dpi = require("beautiful.xresources").apply_dpi
 
 -- {{{ Main
 local theme = {}
-theme.wallpaper = themes_path .. "solarized-light/solarized-light-background.png"
+theme.wallpaper = themes_path .. "common/solarized-background.png"
 -- }}}
 
 -- {{{ Styles
@@ -86,8 +87,8 @@ theme.taglist_squares_unsel = themes_path .. "common/taglist/squarez.png"
 -- }}}
 
 -- {{{ Misc
-theme.awesome_icon           = themes_path .. "themes/solarized-light/redawesome16-min.png"
-theme.menu_submenu_icon      = themes_path .. "themes/themes/default/submenu.png"
+theme.awesome_icon           = themes_path .. "common/redawesome16-min.png"
+theme.menu_submenu_icon      = default_theme_path .. "submenu.png"
 -- }}}
 
 -- {{{ Layout
@@ -113,8 +114,8 @@ theme.layout_cornerse   = themes_path .. "common/layouts/cornerse.png"
 theme.titlebar_close_button_focus  = themes_path .. "common/titlebar/close_focus.png"
 theme.titlebar_close_button_normal = themes_path .. "common/titlebar/close_normal.png"
 
-theme.titlebar_minimize_button_normal = themes_path .. "themes/default/titlebar/minimize_normal.png"
-theme.titlebar_minimize_button_focus  = themes_path .. "themes/default/titlebar/minimize_focus.png"
+theme.titlebar_minimize_button_normal = default_theme_path .. "titlebar/minimize_normal.png"
+theme.titlebar_minimize_button_focus  = default_theme_path .. "titlebar/minimize_focus.png"
 
 theme.titlebar_ontop_button_focus_active  = themes_path .. "common/titlebar/ontop_focus_active.png"
 theme.titlebar_ontop_button_normal_active = themes_path .. "common/titlebar/ontop_normal_active.png"
